@@ -41,4 +41,4 @@ Defect reports.
 # 5.1 Software Requirements:
 The testing environment will include different browsers, Test Automation tools.
 
-Chrome Browser
+Please find the attached test manual test cases for your references.
